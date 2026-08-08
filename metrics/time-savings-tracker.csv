@@ -1,0 +1,10 @@
+prompt_name,department,avg_minutes_saved_per_use,uses_per_month,monthly_hours_saved
+Blog Outline Generator,Marketing,20,8,2.67
+Sales Page Headline Variants,Marketing,30,4,2.00
+Email Nurture Sequence Writer,Marketing,90,2,3.00
+Social Caption Repurposer,Marketing,15,20,5.00
+Onboarding Welcome Email,Client Success,20,10,3.33
+Session Recap Summarizer,Client Success,25,40,16.67
+Client Progress Report Generator,Client Success,45,12,9.00
+Meeting Notes to Action Items,Operations,20,8,2.67
+VA Task Handoff Brief,Operations,15,15,3.75
